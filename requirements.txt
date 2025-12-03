@@ -1,0 +1,21 @@
+# Core ML framework (includes tf.keras)
+tensorflow==2.17.0
+
+# Data processing
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Streamlit for web app
+streamlit==1.39.0
+
+# Hyperparameter tuning (official TF-supported tuner)
+keras-tuner==1.4.7
+
+# Logging and protobuf (needed for TF and tensorboard stability)
+tensorboard==2.17.1
+protobuf==4.25.3
